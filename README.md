@@ -72,8 +72,9 @@ PortfolioFabianGonzalez/
 
 ### 6. **Proyectos**
 - Showcase de proyectos destacados
-- Enlace a GitHub
-- Descripción y tecnologías utilizadas
+- Tarjetas compactas con enlaces a las aplicaciones y sus repositorios
+- Catálogo desplegable de repositorios públicos de GitHub, disponible incluso sin JavaScript
+- El catálogo se mantiene en `index.html`; al publicar nuevos repositorios, agrega sus enlaces allí o visita el perfil de GitHub para consultar la lista actualizada
 
 ### 7. **Contacto**
 - Email

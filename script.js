@@ -74,10 +74,10 @@ const applyLanguage = (lang) => {
     setText('#book-call-button', isEnglish ? 'Book consultation' : 'Agendar consultoría');
     setText('#book-call-button-hero', isEnglish ? 'Book Free Consultation' : 'Agendar Consultoría Gratuita');
 
-    setText('.hero .section__eyebrow', isEnglish ? 'Commercial landing for software services' : 'Landing comercial para servicios de software');
+    setText('.hero .section__eyebrow', isEnglish ? 'Software for real ideas' : 'Software para ideas reales');
     setText('.hero__copy h1', isEnglish
-        ? 'Developing tailored software to automate operations.' 
-        : 'Desarrollo de software a medida.');
+        ? 'I build software that moves your business forward.'
+        : 'Creo software que impulsa tu negocio.');
 
     setText('.hero__subtitle', isEnglish
         ? 'I develop custom web applications, Micro-SaaS solutions and scalable architectures ready for today’s market.'
@@ -152,9 +152,16 @@ const applyLanguage = (lang) => {
         });
     });
 
-    setText('.cases .section__eyebrow', isEnglish ? 'Success cases' : 'Casos de éxito');
-setText('.cases .section__title', isEnglish ? 'Functional products. Seamless experiences.' : 'Productos funcionales. Experiencias fluidas.');
-    setText('.cases .section__subtitle', isEnglish ? 'Each card shows the screen, context and live demo.' : 'Cada tarjeta muestra pantalla, contexto y demo viva.');
+    setText('.cases > .container > .section__eyebrow', isEnglish ? 'Selected projects' : 'Proyectos seleccionados');
+    setText('.cases .section__title', isEnglish ? 'Ideas that become products.' : 'Ideas que se convierten en productos.');
+    setText('.cases .section__subtitle', isEnglish ? 'A selection of applications, experiments and digital solutions. Explore more projects in the GitHub catalog.' : 'Una selección de aplicaciones, experimentos y soluciones digitales. Explora más proyectos en el catálogo de GitHub.');
+    document.querySelectorAll('[data-es][data-en]').forEach((element) => {
+        element.textContent = element.getAttribute(`data-${currentLanguage}`);
+    });
+    document.querySelectorAll('.project-highlight__links a').forEach((link) => {
+        const title = link.closest('.project-highlight').querySelector('h4').textContent;
+        link.setAttribute('aria-label', `${link.textContent}: ${title}`);
+    });
 
     const caseCards = document.querySelectorAll('.case-card');
     const caseCopy = isEnglish ? [
@@ -199,6 +206,20 @@ setText('.cases .section__title', isEnglish ? 'Functional products. Seamless exp
             description: 'Web platform for stickers and digital products focused on conversion and commercial presentation.',
             bullets: ['Problem: poorly structured digital offer', 'Solution: optimized sales landing', 'Impact: better presentation and commercial focus'],
             button: 'View Live Demo'
+        },
+        {
+            tag: 'Point of sale for fairs',
+            title: 'FeriaPOS',
+            description: 'Point-of-sale platform for fair organizers, with separate access for each fair and credentials for each stand.',
+            bullets: ['Problem: sales spread across stands without a central view', 'Solution: multi-tenant POS with fair login and different roles', 'Impact: unified management across multiple fairs'],
+            button: 'View Live Demo'
+        },
+        {
+            tag: 'Fresh food and grocery e-commerce',
+            title: 'Lucia Express',
+            description: 'Online store for wholesale and retail products, with a catalog, shopping cart and direct WhatsApp contact.',
+            bullets: ['Problem: wholesale and retail sales managed manually', 'Solution: e-commerce with catalog, cart and integrated contact', 'Impact: a digital sales channel available around the clock'],
+            button: 'View Live Demo'
         }
     ] : [
         {
@@ -241,6 +262,20 @@ setText('.cases .section__title', isEnglish ? 'Functional products. Seamless exp
             title: 'Aliadaa',
             description: 'Plataforma web para venta de stickers y productos digitales con enfoque directo en conversión y presentación comercial.',
             bullets: ['Problema: oferta digital poco estructurada', 'Solución: landing de venta optimizada', 'Impacto: mejor presentación y foco comercial'],
+            button: 'Ver Demo En Vivo'
+        },
+        {
+            tag: 'Sistema de venta (POS) para ferias',
+            title: 'FeriaPOS',
+            description: 'Plataforma de punto de venta para organizadores de ferias, con acceso por feria y credenciales propias por stand.',
+            bullets: ['Problema: ventas dispersas entre stands sin visión centralizada', 'Solución: POS multi-tenant con acceso por feria y roles diferenciados', 'Impacto: gestión unificada para múltiples ferias'],
+            button: 'Ver Demo En Vivo'
+        },
+        {
+            tag: 'E-commerce de productos frescos y de almacén',
+            title: 'Lucia Express',
+            description: 'Tienda online para venta minorista y mayorista, con catálogo, carrito y contacto directo por WhatsApp.',
+            bullets: ['Problema: ventas por mayor y menor gestionadas de forma manual', 'Solución: e-commerce con catálogo, carrito y atención integrada', 'Impacto: canal de venta digital disponible las 24 horas'],
             button: 'Ver Demo En Vivo'
         }
     ];
