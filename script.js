@@ -165,7 +165,7 @@ const applyLanguage = (lang) => {
 
     setText('.cases > .container > .section__eyebrow', isEnglish ? 'Selected projects' : 'Proyectos seleccionados');
     setText('.cases .section__title', isEnglish ? 'Ideas that become products.' : 'Ideas que se convierten en productos.');
-    setText('.cases .section__subtitle', isEnglish ? 'A selection of applications, experiments and digital solutions. Explore more projects in the GitHub catalog.' : 'Una selección de aplicaciones, experimentos y soluciones digitales. Explora más proyectos en el catálogo de GitHub.');
+    setText('.cases .section__subtitle', isEnglish ? 'A selection of ideas and digital solutions.' : 'Una selección de ideas y soluciones digitales.');
     document.querySelectorAll('[data-es][data-en]').forEach((element) => {
         element.textContent = element.getAttribute(`data-${currentLanguage}`);
     });
