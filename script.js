@@ -98,7 +98,7 @@ const applyLanguage = (lang) => {
     if (heroNotes[1]) heroNotes[1].innerHTML = `<i class="fas fa-chart-line"></i>${isEnglish ? 'Operational automation' : 'Automatización operativa'}`;
     if (heroNotes[2]) heroNotes[2].innerHTML = `<i class="fas fa-brain"></i>${isEnglish ? 'AI integration' : 'Integración con IA'}`;
     setText('.hero__panel-label', isEnglish ? 'Commercial focus' : 'Enfoque comercial');
-    setText('.hero__panel-content h2', isEnglish ? 'From the idea to the system that sells, automates and scales.' : 'De la idea al sistema que vende, automatiza y escala.');
+    setText('.hero__panel-content h2', isEnglish ? 'From the idea to the system that automates and grows.' : 'De la idea al sistema que automatiza y crece.');
     setTextAt(document.querySelectorAll('.hero__bullet-list li'), 0, isEnglish ? 'Architectures ready to grow without rebuilding the product.' : 'Arquitecturas listas para crecer sin rehacer el producto.');
     setTextAt(document.querySelectorAll('.hero__bullet-list li'), 1, isEnglish ? 'Operational flows that reduce friction and errors.' : 'Flujos operativos que reducen fricción y errores.');
     setTextAt(document.querySelectorAll('.hero__bullet-list li'), 2, isEnglish ? 'Clear interfaces that convert visits into calls.' : 'Interfaces claras para convertir visitas en llamadas.');
@@ -109,7 +109,7 @@ const applyLanguage = (lang) => {
 
     setText('.services .section__eyebrow', isEnglish ? 'Services' : 'Servicios');
     setText('.services .section__title', isEnglish ? 'Solutions designed to sell, automate and grow.' : 'Soluciones diseñadas para vender, automatizar y crecer.');
-    setText('.services .section__subtitle', isEnglish ? 'Bento grid built around business impact.' : 'Bento grid comercial con foco en impacto.');
+    setText('.services .section__subtitle', isEnglish ? 'Bento grid built around business impact.' : 'Cuadrícula comercial con foco en impacto.');
 
     const serviceCards = document.querySelectorAll('.service-card');
     const serviceCopy = isEnglish ? [
