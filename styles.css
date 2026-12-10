@@ -950,6 +950,21 @@ body.lang-en .language-toggle__label--right {
     margin-bottom: 1.25rem;
 }
 
+.vcard__link-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.vcard__link-qr {
+    width: 48px;
+    height: 48px;
+    background: #ffffff;
+    padding: 0.25rem;
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+}
+
 .vcard__qr {
     text-align: center;
 }
