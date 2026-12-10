@@ -130,9 +130,9 @@ const applyLanguage = (lang) => {
         }
     ] : [
         {
-            title: 'Desarrollo de MVPs y Micro-SaaS',
-            description: 'Frontend rápido con Angular o React y backend robusto con .NET o Node.js para validar mercado sin sacrificar escalabilidad.',
-            bullets: ['Lanzamiento veloz de producto', 'Arquitectura preparada para monetizar', 'Base técnica lista para iterar']
+            title: 'Desarrollo Web a medida',
+            description: 'Desde la logica del negocio hasta la implementación técnica .',
+            bullets: ['Lanzamiento rapido de producto', 'Arquitectura preparada para crecer', 'Lista para iterar']
         },
         {
             title: 'Automatización de Procesos y Logística',
