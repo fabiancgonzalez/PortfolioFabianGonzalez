@@ -195,10 +195,7 @@ ul {
     height: 3.5rem;
     object-fit: contain;
     display: block;
-    border-radius: 0.9rem;
-    padding: 0.2rem;
-    background: rgba(15, 23, 42, 0.55);
-    box-shadow: 0 10px 26px rgba(56, 189, 248, 0.2);
+    filter: drop-shadow(0 6px 18px rgba(124, 155, 255, 0.35)) drop-shadow(0 0 26px rgba(168, 85, 247, 0.22));
 }
 
 .nav__brand-text {
@@ -927,6 +924,20 @@ body.lang-en .language-toggle__label--right {
     display: block;
     margin-bottom: 0.35rem;
     color: white;
+}
+
+.footer__brand {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.footer__brand-logo {
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 4px 14px rgba(124, 155, 255, 0.3));
 }
 
 .footer__copy {

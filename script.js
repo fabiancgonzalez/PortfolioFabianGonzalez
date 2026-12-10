@@ -48,14 +48,25 @@ const applyLanguage = (lang) => {
     document.body.classList.toggle('lang-en', isEnglish);
 
     document.title = isEnglish
-        ? 'Fabián González | Software and Micro-SaaS for businesses'
-        : 'Fabián González | Software y Micro-SaaS para negocios';
+        ? 'Ceferin AI Labs | Software and Micro-SaaS for businesses'
+        : 'Ceferin AI Labs | Software y Micro-SaaS para negocios';
 
     const descriptionMeta = document.querySelector('meta[name="description"]');
     if (descriptionMeta) {
         descriptionMeta.setAttribute('content', isEnglish
-            ? 'Landing page for software and Micro-SaaS to automate processes, scale sales and book consultations.'
-            : 'Landing page de software y Micro-SaaS para automatizar procesos, escalar ventas y agendar consultorías.');
+            ? 'Ceferin AI Labs: software and Micro-SaaS to automate processes, scale sales and book consultations.'
+            : 'Ceferin AI Labs: software y Micro-SaaS para automatizar procesos, escalar ventas y agendar consultorías.');
+    }
+
+    const brandLogo = document.querySelector('.nav__brand-logo');
+    if (brandLogo) {
+        brandLogo.setAttribute('alt', isEnglish ? 'Ceferin AI Labs logo' : 'Logo de Ceferin AI Labs');
+    }
+    setText('.nav__brand-text strong', 'Ceferin AI Labs');
+    setText('.nav__brand-text small', isEnglish ? 'AI & Software Lab' : 'Laboratorio de IA & Software');
+    const footerBrandLogo = document.querySelector('.footer__brand-logo');
+    if (footerBrandLogo) {
+        footerBrandLogo.setAttribute('alt', isEnglish ? 'Ceferin AI Labs logo' : 'Logo de Ceferin AI Labs');
     }
 
     if (languageToggle) {
@@ -330,13 +341,17 @@ const applyLanguage = (lang) => {
     if (contactSubmit) contactSubmit.innerHTML = `<i class="fas fa-paper-plane"></i>${isEnglish ? 'Send inquiry' : 'Enviar consulta'}`;
     setText('.contact-form__hint', isEnglish ? 'You can also write on WhatsApp if you prefer an immediate response.' : 'También puedes escribir por WhatsApp si prefieres una respuesta inmediata.');
 
-    setText('footer strong', 'Fabián González');
-    setText('footer p', isEnglish ? 'Software for businesses, automation and Micro-SaaS.' : 'Software para negocios, automatización y Micro-SaaS.');
+    setText('footer strong', 'Ceferin AI Labs');
+    setText('.footer__brand p', isEnglish ? 'Software for businesses, automation and Micro-SaaS.' : 'Software para negocios, automatización y Micro-SaaS.');
     const footerCopy = document.querySelector('.footer__copy');
     if (footerCopy) {
         footerCopy.innerHTML = isEnglish
-            ? '© <span id="current-year"></span> Fabián González. All rights reserved.'
-            : '© <span id="current-year"></span> Fabián González. Todos los derechos reservados.';
+            ? '© <span id="current-year"></span> Ceferin AI Labs. All rights reserved.'
+            : '© <span id="current-year"></span> Ceferin AI Labs. Todos los derechos reservados.';
+        const yearSpan = document.getElementById('current-year');
+        if (yearSpan) {
+            yearSpan.textContent = new Date().getFullYear();
+        }
     }
 
     setText('#cert-modal-title', isEnglish ? 'Technical certifications' : 'Certificaciones técnicas');
