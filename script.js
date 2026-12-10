@@ -88,11 +88,11 @@ const applyLanguage = (lang) => {
     setText('.hero .section__eyebrow', isEnglish ? 'Software for real ideas' : 'Software para ideas reales');
     setText('.hero__copy h1', isEnglish
         ? 'I build software that moves your business forward.'
-        : 'Creo software que impulsa tu negocio.');
+        : 'Construyosoftware que impulsa tu negocio.');
 
     setText('.hero__subtitle', isEnglish
-        ? 'I develop custom web applications, Micro-SaaS solutions and scalable architectures ready for today’s market.'
-        : 'Desarrollo aplicaciones web a medida, soluciones Micro-SaaS y arquitecturas escalables preparadas para el mercado actual.');
+        ? 'I develop custom web applications, Micro-Apps solutions and scalable architectures ready for today’s market.'
+        : 'Desarrollo aplicaciones web a medida, soluciones Micro-Apps y arquitecturas escalables preparadas para el mercado actual.');
     const heroNotes = document.querySelectorAll('.hero__notes span');
     if (heroNotes[0]) heroNotes[0].innerHTML = `<i class="fas fa-bolt"></i>${isEnglish ? 'MVPs and Micro-SaaS' : 'MVPs y Micro-SaaS'}`;
     if (heroNotes[1]) heroNotes[1].innerHTML = `<i class="fas fa-chart-line"></i>${isEnglish ? 'Operational automation' : 'Automatización operativa'}`;
@@ -114,8 +114,8 @@ const applyLanguage = (lang) => {
     const serviceCards = document.querySelectorAll('.service-card');
     const serviceCopy = isEnglish ? [
         {
-            title: 'MVP and Micro-SaaS Development',
-            description: 'Fast frontend with Angular or React and robust backend with .NET or Node.js to validate the market without sacrificing scalability.',
+            title: 'Web Development',
+            description: 'From business logic to technical implementation.',
             bullets: ['Fast product launch', 'Monetization-ready architecture', 'Base ready to iterate']
         },
         {
