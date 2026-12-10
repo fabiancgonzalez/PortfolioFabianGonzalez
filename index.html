@@ -40,6 +40,7 @@
                     <li><a class="nav__link" href="#services">Servicios</a></li>
                     <li><a class="nav__link" href="#cases">Casos de Éxito</a></li>
                     <li><a class="nav__link" href="#why">Por qué yo</a></li>
+                    <li><a class="nav__link" href="#vcard">vCard</a></li>
                     <li><a class="nav__link" href="#contact">Contacto</a></li>
                 </ul>
                 <button class="language-toggle" id="language-toggle" type="button" aria-label="Cambiar idioma">
@@ -471,6 +472,15 @@
                             <span>Descargar CV English</span>
                         </a>
                     </div>
+                    <div class="share-qr reveal">
+                        <div class="share-qr__code" id="share-qr-code" >
+                            <img src="imagenes/Brand/qr-code.png" alt="Código QR" loading="lazy">
+                        </div>
+                        <div class="share-qr__text">
+                            <strong data-es="Comparte esta página" data-en="Share this page">Comparte esta página</strong>
+                            <p data-es="Escanea el código QR con tu celular para abrir este portfolio y compartirlo." data-en="Scan the QR code with your phone to open this portfolio and share it.">Escanea el código QR con tu celular para abrir este portfolio y compartirlo.</p>
+                        </div>
+                    </div>
                 </div>
 
                 <form class="contact-form reveal" id="contact-form">
@@ -492,6 +502,43 @@
                     </button>
                     <p class="contact-form__hint">También puedes escribir por WhatsApp si prefieres una respuesta inmediata.</p>
                 </form>
+            </div>
+        </section>
+
+        <section class="vcard section" id="vcard">
+            <div class="container">
+                <div class="vcard__card reveal">
+                    <div class="vcard__profile">
+                        <img class="vcard__avatar" src="imagenes/Brand/Profile_Linkedin.jpg" alt="Foto de perfil de Fabián González en LinkedIn" loading="lazy">
+                        <div class="vcard__identity">
+                            <p class="section__eyebrow" data-es="Tarjeta digital" data-en="Digital card">Tarjeta digital</p>
+                            <h2 class="vcard__name">Fabián Ceferino González</h2>
+                            <p class="vcard__role">Full Stack Developer · Ceferin AI Labs</p>
+                            <div class="vcard__links">
+                                <a class="contact-pill" href="https://wa.me/5493513729188" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+                                <a class="contact-pill" href="https://linkedin.com/in/fabiangonzalezmonier" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-linkedin"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a class="contact-pill" href="mailto:ceferinomonier@gmail.com">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email</span>
+                                </a>
+                            </div>
+                            <a class="button button--primary" href="Fabian_Gonzalez.vcf" download>
+                                <i class="fas fa-address-card"></i>
+                                <span data-es="Guardar contacto" data-en="Save contact">Guardar contacto</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="vcard__qr">
+                        <img src="imagenes/Brand/qr-code.png" alt="Código QR para compartir la tarjeta digital" loading="lazy" width="180" height="180">
+                        <p data-es="Escanea el QR para abrir y compartir mi tarjeta con cualquier celular." data-en="Scan the QR to open and share my card with any phone.">Escanea el QR para abrir y compartir mi tarjeta con cualquier celular.</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>

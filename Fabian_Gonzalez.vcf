@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:González;Fabián Ceferino;;;
+FN:Fabián Ceferino González
+ORG:Ceferin AI Labs
+TITLE:Full Stack Developer
+TEL;TYPE=CELL,VOICE:+5493513729188
+EMAIL;TYPE=INTERNET:ceferinomonier@gmail.com
+URL:https://fabiancgonzalez.vercel.app/
+URL;TYPE=LinkedIn:https://linkedin.com/in/fabiangonzalezmonier
+URL;TYPE=GitHub:https://github.com/fabiancgonzalez
+END:VCARD

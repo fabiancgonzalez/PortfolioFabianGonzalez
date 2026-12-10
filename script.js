@@ -74,8 +74,8 @@ const applyLanguage = (lang) => {
     }
 
     const navLabels = isEnglish
-        ? ['Home', 'Services', 'Success Cases', 'Why me', 'Contact']
-        : ['Inicio', 'Servicios', 'Casos de Éxito', 'Por qué yo', 'Contacto'];
+        ? ['Home', 'Services', 'Success Cases', 'Why me', 'vCard', 'Contact']
+        : ['Inicio', 'Servicios', 'Casos de Éxito', 'Por qué yo', 'vCard', 'Contacto'];
     navLinks.forEach((link, index) => {
         if (navLabels[index]) {
             link.textContent = navLabels[index];
